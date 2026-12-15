@@ -1,14 +1,15 @@
+  
 <!DOCTYPE html>
-  <html lang="en">
-    <head>
-<meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title> My Personal Portfolio</title>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
 
-      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
-      <style>
-         * {
+    <style>
+        * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -32,8 +33,7 @@
             font-size: 48px;
             color: #d96f91;
             margin-bottom: 15px;
-          text-align: center;
-          
+            text-align: center;
         }
 
         header p {
@@ -97,6 +97,30 @@
             font-size: 22px;
         }
 
+        .pdf-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .pdf-list a {
+            display: block;
+            padding: 15px;
+            background: #fff1f5;
+            border: 1px solid #f4dce5;
+            border-radius: 10px;
+            color: #a96f83;
+            text-decoration: none;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .pdf-list a:hover {
+            background: #fce0e9;
+            color: #d96f91;
+            transform: translateX(5px);
+        }
+
         @media (max-width: 600px) {
             header h1 {
                 font-size: 36px;
@@ -110,65 +134,65 @@
             section {
                 margin: 25px 15px;
                 padding: 25px;
-
-              .pdf-list {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.pdf-list a {
-    display: block;
-    padding: 15px;
-    background: #fff1f5;
-    border: 1px solid #f4dce5;
-    border-radius: 10px;
-    color: #a96f83;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.pdf-list a:hover {
-    background: #fce0e9;
-    color: #d96f91;
-    transform: translateX(5px);
-}
             }
         }
-      </style>
-    </head>
-<body>
-  <header>
-<h1> Mark Vincent B. Ting </h1>
-<p>Welcome to my personal portfolio! Feel free to check out any of my information!</p>
-  </header>
-  <nav>
- <a href="#about">About Me</a>
-<a href="#works">My Works</a>
-    <a href="#interests">Interests</a>
-  
-</nav>
-  <section id="about">
-    <h2>ABOUT ME</h2>
-    <p>I am an IT Student currently studying at NU Clark.<br>
-    I am still a beginner level in Java and HTML</p>
-  </section>
+    </style>
+</head>
 
-  <section id<="works">
-    <h2>MY WORKS</h2>
-    <div class="pdf-list">
-      <center>
-   <a href="Activity 1.pdf" target="_blank"> Activity 1</a> <br>
-         <a href="Activity 2.pdf" target="_blank"> Activity 2</a> <br>
-         <a href="Activity 3.pdf" target="_blank"> Activity 3</a> 
-      </center>
-    </div>
-  </section>
-    <section id="interests">
-      <h2>MY INTERESTS</h2>
-      <p> I am good in terms of communication<br>
-      I love designing anything<br>
-      Im a slow learner but dedicated to learn.
+<body>
+
+    <header>
+        <h1>Mark Vincent B. Ting</h1>
+        <p>Welcome to my personal portfolio! Feel free to check out any of my information!</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#works">My Works</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact Me</a>
+    </nav>
+
+    <section id="about">
+        <h2>ABOUT ME</h2>
+        <p>
+            I am an IT Student currently studying at NU Clark.<br>
+            I am still a beginner level in Java and HTML.
+        </p>
     </section>
-      </p>
+
+    <section id="works">
+        <h2>MY WORKS</h2>
+
+        <div class="pdf-list">
+            <a href="Activity 1.pdf" target="_blank">📄 Activity 1</a>
+            <a href="Activity 2.pdf" target="_blank">📄 Activity 2</a>
+            <a href="Activity 3.pdf" target="_blank">📄 Activity 3</a>
+        </div>
+    </section>
+
+    <section id="Facts">
+        <h2>MY FACTS</h2>
+        <p>
+            I am good in terms of communication.<br>
+            I love designing anything.<br>
+            I'm a slow learner but dedicated to learn.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>CONTACT ME</h2>
+        <p>
+            Email:
+            <a href="mailto:tingmb@students.nu-clark.edu.ph">
+                tingmb@students.nu-clark.edu.ph
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Mark Vincent B. Ting</p>
+    </footer>
+
 </body>
+</html>
